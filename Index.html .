@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="MILA INFO HUB - Digital products, educational resources and online services.">
+
+<title>MILA INFO HUB | Connect • Learn • Grow</title>
+
+<style>
+:root {
+  --gold: #d6ad55;
+  --black: #090909;
+  --panel: #171717;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+  background: #090909;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 70px 20px;
+  background: radial-gradient(circle, #292010, #090909 65%);
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 65px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.hero p {
+  color: #ccc;
+  margin-bottom: 30px;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #090909;
+  padding: 13px 27px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: #f0cf82;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  color: var(--gold);
+  font-size: 32px;
+}
+
+.section-title p {
+  color: #aaa;
+}
+
+.about {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+.about p {
+  color: #ccc;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(220px, 1fr)
+  );
+  gap: 22px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #38302a;
+  border-radius: 10px;
+  padding: 28px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+.mission {
+  text-align: center;
+  background: #15120c;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: #bbb;
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #333;
+  color: #999;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MILA INFO HUB</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <h1>
+      Welcome to
+      <span class="gold">MILA INFO HUB</span>
+    </h1>
+
+    <p>
+      Your destination for digital learning,
+      useful resources and online opportunities.
+    </p>
+
+    <a href="#services" class="btn">
+      Explore Our Services
+    </a>
+
+    <a href="#about" class="btn">
+      Learn More
+    </a>
+
+  </div>
+</section>
+
+<section id="about">
+
+  <div class="section-title">
+    <h2>About Us</h2>
+    <p>Discover MILA INFO HUB</p>
+  </div>
+
+  <div class="about">
+    <p>
+      MILA INFO HUB is an independent digital platform
+      focused on sharing educational resources,
+      digital products and useful online services.
+
+      Our aim is to make learning and digital
+      opportunities more accessible.
+    </p>
+  </div>
+
+</section>
+
+<section id="services">
+
+  <div class="section-title">
+    <h2>What We Offer</h2>
+    <p>Explore our areas of focus</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Digital Products</h3>
+      <p>
+        Discover useful digital resources,
+        downloadable materials and learning tools.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Online Learning</h3>
+      <p>
+        Access educational information,
+        knowledge and learning opportunities.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Online Services</h3>
+      <p>
+        Explore digital services and resources
+        designed to support your goals.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Digital Community</h3>
+      <p>
+        Connect, exchange ideas and discover
+        opportunities in the digital world.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="mission">
+
+  <div class="section-title">
+    <h2>Our Mission</h2>
+  </div>
+
+  <p>
+    To connect people with knowledge,
+    inspire learning and encourage growth
+    through digital opportunities.
+  </p>
+
+  <br>
+
+  <h3 class="gold">
+    CONNECT • LEARN • GROW
+  </h3>
+
+</section>
+
+<section id="contact" class="contact">
+
+  <div class="section-title">
+    <h2>Contact Us</h2>
+    <p>We would love to hear from you.</p>
+  </div>
+
+  <p>
+    For business inquiries and customer support,
+    contact us through our official communication channels.
+  </p>
+
+  <p>Business: MILA INFO HUB</p>
+
+</section>
+
+</main>
+
+<footer>
+  © <span id="year"></span>
+  <span>MILA INFO HUB</span>.
+  All rights reserved.
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
